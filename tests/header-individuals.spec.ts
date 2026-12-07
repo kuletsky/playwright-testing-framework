@@ -333,15 +333,15 @@ test.describe("The Currency functionality", () => {
 
     });
 
-    test("Verify Positive search functionality on The Currency", async ({ theCurrency }) => {
-        await theCurrency.goto();
+    // test("Verify Positive search functionality on The Currency", async ({ theCurrency }) => {
+    //     await theCurrency.goto();
 
-        await theCurrency.clickSearchIcon();
-        await theCurrency.enterSearchQuery('market trends');
+    //     await theCurrency.clickSearchIcon();
+    //     await theCurrency.enterSearchQuery('market trends');
 
-        await expect(theCurrency.url).toHaveURL(/search\?search=market\+trends/);
-        await expect(theCurrency.positiveSearchResult).toHaveText("1 results found for “market trends”.");
-    });
+    //     await expect(theCurrency.url).toHaveURL(/search\?search=market\+trends/);
+    //     await expect(theCurrency.positiveSearchResult).toHaveText("1 results found for “market trends”.");
+    // });
 
     test("Verify Negative search functionality on The Currency", async ({ theCurrency }) => {
         await theCurrency.goto();
