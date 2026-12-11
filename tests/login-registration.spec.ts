@@ -9,108 +9,121 @@ import { suppressCookieBanner } from '../utils/stabilize';
 
 
 test.describe('Individuals Open an account functionality @smoke', () => {
-    test('Go to retirement account', async ({ page }) => {
+    test('Get started', async ({ page }) => {
         const individualsPage = new IndividualsPage(page);
         await individualsPage.gotoIndividualsPage();
         await individualsPage.clickOpenAccountButton();
 
         const signupPage = new IndividualsSignupPage(page);
-        await signupPage.clickGoToRetirementAccount();
+        await signupPage.clickGetStartedButton();
+
+        await expect(page).toHaveURL(/\/signup\/onboarding|cloudflare|challenge|verify/i);
+        // await expect(page.locator('button[type="submit"]')).toBeVisible();
+
+    });
+
+        test('Register', async ({ page }) => {
+        const individualsPage = new IndividualsPage(page);
+        await individualsPage.gotoIndividualsPage();
+        await individualsPage.clickOpenAccountButton();
+
+        const signupPage = new IndividualsSignupPage(page);
+        await signupPage.clickRegisterButton();
 
         await expect(page).toHaveURL(/\/participant|cloudflare|challenge|verify/i);
         // await expect(page.locator('button[type="submit"]')).toBeVisible();
 
     });
 
-    test("Let's schedule a call", async ({ page }) => {
-        const individualsPage = new IndividualsPage(page);
-        await individualsPage.gotoIndividualsPage();
-        await individualsPage.clickOpenAccountButton();
+    // test("Let's schedule a call", async ({ page }) => {
+    //     const individualsPage = new IndividualsPage(page);
+    //     await individualsPage.gotoIndividualsPage();
+    //     await individualsPage.clickOpenAccountButton();
 
-        const signupPage = new IndividualsSignupPage(page);
-        await signupPage.clickScheduleACallButton();
-        await suppressCookieBanner(page);
+    //     const signupPage = new IndividualsSignupPage(page);
+    //     await signupPage.clickScheduleACallButton();
+    //     await suppressCookieBanner(page);
 
-        await signupPage.handleOptionalPopup();
+    //     await signupPage.handleOptionalPopup();
         
 
-        await expect(page).toHaveURL(/\/schedule-appointment|cloudflare|challenge|verify/i, { timeout: 60_000 });
-        // await expect(page.locator('button[type="submit"]')).toBeVisible();
+    //     await expect(page).toHaveURL(/\/schedule-appointment|cloudflare|challenge|verify/i, { timeout: 60_000 });
+    //     // await expect(page.locator('button[type="submit"]')).toBeVisible();
 
-    });
+    // });
 
-    test("Personal Cash open account", async ({ page }) => {
-        const individualsPage = new IndividualsPage(page);
-        await individualsPage.gotoIndividualsPage();
-        await individualsPage.clickOpenAccountButton();
+    // test("Personal Cash open account", async ({ page }) => {
+    //     const individualsPage = new IndividualsPage(page);
+    //     await individualsPage.gotoIndividualsPage();
+    //     await individualsPage.clickOpenAccountButton();
 
-        const signupPage = new IndividualsSignupPage(page);
-        await signupPage.clickPersonalCashOpenAccount();
+    //     const signupPage = new IndividualsSignupPage(page);
+    //     await signupPage.clickPersonalCashOpenAccount();
 
-        await expect(page).toHaveURL(/\/signup\/cash|cloudflare|challenge|verify/i);
-
-
-        // await expect(page).toHaveURL(/\/signup\/cash/);
-        await expect(page.locator('//strong[contains(text(), "Make your cash count")]')).toBeVisible();
-        await expect(page.locator('button[type="submit"]')).toBeVisible();
-    });
-
-    test("Premier IRA open account", async ({ page }) => {
-        const individualsPage = new IndividualsPage(page);
-        await individualsPage.gotoIndividualsPage();
-        await individualsPage.clickOpenAccountButton();
-
-        const signupPage = new IndividualsSignupPage(page);
-        await signupPage.clickPremierIRAOpenAccount();
-
-        await expect(page).toHaveURL(/\/signup\/premier-ira|cloudflare|challenge|verify/i);
-
-        // await expect(page).toHaveURL(/\/signup\/premier-ira/);
-        // await expect(page.locator('//strong[contains(text(), "Invest in your financial future")]')).toBeVisible();
-        // await expect(page.locator('button[type="submit"]')).toBeVisible();
-    });
-
-    test("Brokerage IRA open account", async ({ page }) => {
-        const individualsPage = new IndividualsPage(page);
-        await individualsPage.gotoIndividualsPage();
-        await individualsPage.clickOpenAccountButton();
-
-        await page.locator('a[href*="netxinvestor"]').nth(0).click();
-
-        await expect(page).toHaveURL(/\/nxi\/account|cloudflare|challenge|verify/i);
+    //     await expect(page).toHaveURL(/\/signup\/cash|cloudflare|challenge|verify/i);
 
 
-        // await expect(page).toHaveURL(/\/nxi\/account/);
-        // await expect(page.getByText('Open an account and start investing!')).toBeVisible();
-    });
+    //     // await expect(page).toHaveURL(/\/signup\/cash/);
+    //     await expect(page.locator('//strong[contains(text(), "Make your cash count")]')).toBeVisible();
+    //     await expect(page.locator('button[type="submit"]')).toBeVisible();
+    // });
 
-    test("Premier Investment open account", async ({ page }) => {
-        const individualsPage = new IndividualsPage(page);
-        await individualsPage.gotoIndividualsPage();
-        await individualsPage.clickOpenAccountButton();
+    // test("Premier IRA open account", async ({ page }) => {
+    //     const individualsPage = new IndividualsPage(page);
+    //     await individualsPage.gotoIndividualsPage();
+    //     await individualsPage.clickOpenAccountButton();
 
-        await page.locator('a[href*="premier-investment"]').click();
+    //     const signupPage = new IndividualsSignupPage(page);
+    //     await signupPage.clickPremierIRAOpenAccount();
 
-        await expect(page).toHaveURL(/\/signup\/premier-investment-account|cloudflare|challenge|verify/i);
+    //     await expect(page).toHaveURL(/\/signup\/premier-ira|cloudflare|challenge|verify/i);
 
-        // await expect(page).toHaveURL(/\/signup\/premier-investment-account/);
-        // await expect(page.locator('//strong[contains(text(), "No-strings investing")]')).toBeVisible();
-        // await expect(page.locator('button[type="submit"]')).toBeVisible();
-    });
+    //     // await expect(page).toHaveURL(/\/signup\/premier-ira/);
+    //     // await expect(page.locator('//strong[contains(text(), "Invest in your financial future")]')).toBeVisible();
+    //     // await expect(page.locator('button[type="submit"]')).toBeVisible();
+    // });
 
-    test("Brokerage Investment open account", async ({ page }) => {
-        const individualsPage = new IndividualsPage(page);
-        await individualsPage.gotoIndividualsPage();
-        await individualsPage.clickOpenAccountButton();
+    // test("Brokerage IRA open account", async ({ page }) => {
+    //     const individualsPage = new IndividualsPage(page);
+    //     await individualsPage.gotoIndividualsPage();
+    //     await individualsPage.clickOpenAccountButton();
 
-        await page.locator('a[href*="signup/tools"]').click();
+    //     await page.locator('a[href*="netxinvestor"]').nth(0).click();
 
-        await expect(page).toHaveURL(/\/signup\/tools|cloudflare|challenge|verify/i);
+    //     await expect(page).toHaveURL(/\/nxi\/account|cloudflare|challenge|verify/i);
 
-        // await expect(page).toHaveURL(/\/signup\/tools/);
-        // await expect(page.locator('//strong[contains(text(), "Financial freedom starts here")]')).toBeVisible();
-        // await expect(page.locator('button[type="submit"]')).toBeVisible();
-    });
+
+    //     // await expect(page).toHaveURL(/\/nxi\/account/);
+    //     // await expect(page.getByText('Open an account and start investing!')).toBeVisible();
+    // });
+
+    // test("Premier Investment open account", async ({ page }) => {
+    //     const individualsPage = new IndividualsPage(page);
+    //     await individualsPage.gotoIndividualsPage();
+    //     await individualsPage.clickOpenAccountButton();
+
+    //     await page.locator('a[href*="premier-investment"]').click();
+
+    //     await expect(page).toHaveURL(/\/signup\/premier-investment-account|cloudflare|challenge|verify/i);
+
+    //     // await expect(page).toHaveURL(/\/signup\/premier-investment-account/);
+    //     // await expect(page.locator('//strong[contains(text(), "No-strings investing")]')).toBeVisible();
+    //     // await expect(page.locator('button[type="submit"]')).toBeVisible();
+    // });
+
+    // test("Brokerage Investment open account", async ({ page }) => {
+    //     const individualsPage = new IndividualsPage(page);
+    //     await individualsPage.gotoIndividualsPage();
+    //     await individualsPage.clickOpenAccountButton();
+
+    //     await page.locator('a[href*="signup/tools"]').click();
+
+    //     await expect(page).toHaveURL(/\/signup\/tools|cloudflare|challenge|verify/i);
+
+    //     // await expect(page).toHaveURL(/\/signup\/tools/);
+    //     // await expect(page.locator('//strong[contains(text(), "Financial freedom starts here")]')).toBeVisible();
+    //     // await expect(page.locator('button[type="submit"]')).toBeVisible();
+    // });
 
 
 

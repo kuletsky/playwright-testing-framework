@@ -34,7 +34,7 @@ export class theCurrency extends BasePage {
         this.logo = page.getByRole('img', { name: "The Currency homepage. Power up with today's financial news." });
         this.empowerLogo = page.getByRole('img', { name: "Empower homepage" });
         this.todaysDateBlock = page.locator('#todays-date-custom');
-        this.regionHeader = page.locator('.region-header ul.menu.menu--level-1');
+        this.regionHeader = page.locator('#block-blogs-menu ul');
         this.regionHeaderLinks = this.regionHeader.locator('a');
         this.glossary = page.locator('.glossary-link a');
         this.navMenuLinks = page.locator('.menu--currency-categories .menu-item');

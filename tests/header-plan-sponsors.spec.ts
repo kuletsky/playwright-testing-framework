@@ -107,11 +107,11 @@ test.describe('Menu visibility', () => {
 test.describe('Markets menu functionality', () => {
     // Data-driven tests for Markets menu items
     const marketsLinks = [
-        { name: 'Small and growing businesses', menuHeading: 'Small and growing businesses', url: '/plan-sponsors/what-we-offer/small-and-growing-businesses', pageHeading: "Plan management made simple with flexible service, expert support, and smart solutions. " },
-        { name: 'Large and mega corporations', menuHeading: 'Large and mega corporations', url: '/plan-sponsors/what-we-offer/large-and-mega-corporations', pageHeading: "Built on partnership. Defined by results." },
-        { name: 'Pooled workplace plans', menuHeading: "Pooled workplace plans", url: '/plan-sponsors/markets/pooled-workplace-plans', pageHeading: "Pooled plans that reduce complexity" },
+        { name: 'Small and growing businesses', menuHeading: 'Small and growing businesses', url: '/plan-sponsors/what-we-offer/small-to-mid', pageHeading: "Plan management made simple with flexible service, expert support, and smart solutions. " },
+        { name: 'Large and mega corporations', menuHeading: 'Large and mega corporations', url: '/plan-sponsors/what-we-offer/large-to-mega', pageHeading: "Built on partnership. Defined by results." },
+        { name: 'Pooled workplace plans', menuHeading: "Pooled workplace plans", url: '/plan-sponsors/what-we-offer/multiple-employer', pageHeading: "Pooled plans that reduce complexity" },
         { name: 'Government', menuHeading: "Government", url: '/plan-sponsors/what-we-offer/government', pageHeading: "Built on experience. Focused on results." },
-        { name: 'Not-for-profit​', menuHeading: "Not-for-profit", url: '/plan-sponsors/markets/not-for-profit', pageHeading: "Built for good. Ready to perform." },
+        { name: 'Not-for-profit​', menuHeading: "Not-for-profit", url: '/plan-sponsors/what-we-offer/not-for-profit-overview', pageHeading: "Built for good. Ready to perform." },
         { name: 'Taft-Hartley​', menuHeading: "Taft-Hartley", url: '/plan-sponsors/what-we-offer/taft-hartley-plans', pageHeading: "Backing members. Securing futures." },
     ]
     for (const link of marketsLinks) {
@@ -142,8 +142,8 @@ test.describe('Markets menu functionality', () => {
 test.describe('Solutions menu functionality', () => {
     // Data-driven tests for Solutions menu items
     const solutionsLinks = [
-        { name: 'Integrated workplace solutions', menuHeading: 'Integrated workplace solutions', url: '/plan-sponsors/what-we-offer/integrated-workplace-solutions', pageHeading: "The future of workplace is here" },
-        { name: 'Advisory services​', menuHeading: 'Advisory services', url: '/plan-sponsors/what-we-offer/retirement-income', pageHeading: "Advisory Services" },
+        { name: 'Integrated workplace solutions', menuHeading: 'Integrated workplace solutions', url: '/plan-sponsors/what-we-offer/total-retirement-solutions', pageHeading: "The future of workplace is here" },
+        { name: 'Advisory services​', menuHeading: 'Advisory services', url: '/plan-sponsors/what-we-offer/advisory-services', pageHeading: "Advisory Services" },
         // { name: 'Retirement solutions​', menuHeading: 'Retirement solutions', url: '/plan-sponsors/what-we-offer/retirement-solutions', pageHeading: "Retirement Solutions Group" },
         { name: 'Defined contribution plans', menuHeading: 'Defined contribution plans', url: '/plan-sponsors/what-we-offer/defined-contribution-plans', pageHeading: "Defined contribution plans. Built to engage. Trusted to deliver." },
         { name: 'Defined benefit plans', menuHeading: 'Defined benefit plans', url: '/plan-sponsors/what-we-offer/defined-benefit-plans', pageHeading: "Defined benefit plans. Smarter for you. Simpler for them." },
@@ -201,7 +201,7 @@ test.describe('Learn menu functionality', () => {
     // Data-driven tests for LEARN menu items
     const learnLinks = [
         { name: 'Investment Insights', menuHeading: "Investment Insights", url: '/investment-insights', pageHeading: "Latest Content" },
-        { name: 'The Currency', menuHeading: "Power up with the latest money news for life, work and play.", url: '/the-currency/life/homeowners-35-trillion-equity', pageHeading: "Money" },
+        { name: 'The Currency', menuHeading: "Power up with the latest money news for life, work and play.", url: '/the-currency', pageHeading: "Money" },
     ]
     for (const link of learnLinks) {
         test(`Click LEARN - ${link.name}`, async ({ planSponsorsPage, page }) => {

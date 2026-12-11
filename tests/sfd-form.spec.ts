@@ -6,10 +6,11 @@ test.describe("SFD Form functionality", () => {
         await individualsPage.gotoIndividualsPage();
         await individualsPage.clickOpenAccountButton();
 
-        await individualsSignupPage.clickPersonalCashOpenAccount();
+        // await individualsSignupPage.clickPersonalCashOpenAccount();
+        await individualsSignupPage.clickGetStartedButton();
         await suppressCookieBanner(page);
 
-        await expect(sfdPage.url).toHaveURL(/\/signup\/cash|cloudflare|challenge|verify/i);
+        await expect(sfdPage.url).toHaveURL(/\/signup\/onboarding|cloudflare|challenge|verify/i);
         await expect(sfdPage.heading).toBeVisible();
         await expect(sfdPage.isSubmitButton).toBeVisible();
         await expect(sfdPage.isSubmitButton).toBeDisabled();

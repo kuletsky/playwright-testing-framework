@@ -83,9 +83,9 @@ export class AnalyticsPage extends BasePage {
     WhyEmpowerMenu: "[aria-label='Why Empower']",
 
     // Contextual Menu
-    IndividualsMenu: "[data-drupal-link-system-path='node\\/12631']",
-    PlanSponsorsMenu: "li:nth-of-type(2) > .antialiased.block.font-medium.px-8.text-primary-blue",
-    FinancialProfessMenu: "li:nth-of-type(3) > .antialiased.block.font-medium.px-8.text-primary-blue",
+    IndividualsMenu: "li a[href='/home'][data-once='nav-main-contextual-link-click emp-amplitude-deviceid']",
+    PlanSponsorsMenu: "li a[href='/plan-sponsors'][data-once='nav-main-contextual-link-click emp-amplitude-deviceid']",
+    FinancialProfessMenu: "li a[href='/financial-professionals'][data-once='nav-main-contextual-link-click emp-amplitude-deviceid']",
 
     // Submenu
     privetClientMenu: "#dropdown-desktop-0-0 [aria-label='Private Client']",

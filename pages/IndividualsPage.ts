@@ -61,7 +61,7 @@ export class IndividualsPage extends BasePage {
     }
 
     getContextualLinks(): Locator {
-        return this.page.locator("li a[data-once='nav-main-contextual-link-click']");
+        return this.page.locator("#block-empulsify-2025-contextual-nav div ul li");
     }
 
     getProductAndServicesMenuLinks(): Locator {

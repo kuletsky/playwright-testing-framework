@@ -2,17 +2,17 @@ import { test, expect } from '../fixtures';
 import { MarketingParamsPage } from '../pages/MarketingParamsPage';
 
 export const marketingParamsData = [
-  { element: 'defaultForm',                 paramValue: '',                          skipValue: '',       headingForm: 'Set up your Empower Personal Dashboard™', url: '/signup/onboarding?btn=1' }, 
-  { element: 'RetirementIntentAffiliate',   paramValue: 'RetirementIntentAffiliate', skipValue: 'false',  headingForm: 'Set up your Empower Personal Dashboard™', url: 'signup/tools?marketing_param=RetirementIntentAffiliate&btn=2' },
-  { element: 'zs_tools',                    paramValue: 'zs_tools', skipValue: 'false',  headingForm: 'Set up your Empower Personal Dashboard™', url: 'signup/tools?marketing_param=zs_tools&btn=3' },
-  { element: 'zs_investment',               paramValue: 'zs_investment', skipValue: 'false',  headingForm: 'Set up your Empower Personal Dashboard™', url: 'signup/onboarding?marketing_param=zs_investment&btn=4' },
-  { element: 'zs_retirement',               paramValue: 'zs_retirement', skipValue: 'false',  headingForm: 'Set up your Empower Personal Dashboard™', url: 'signup/tools?marketing_param=zs_retirement&btn=5' },
-  { element: 'zs_networth',                 paramValue: 'zs_networth', skipValue: 'false',  headingForm: 'Set up your Empower Personal Dashboard™', url: 'signup/tools?marketing_param=zs_networth&btn=6' },
-  { element: 'zs_budgeting',                paramValue: 'zs_budgeting', skipValue: 'false',  headingForm: 'Set up your Empower Personal Dashboard™', url: 'signup/tools?marketing_param=zs_budgeting&btn=7' },
-  { element: 'zs_cashflow',                 paramValue: 'zs_cashflow', skipValue: 'false',  headingForm: 'Set up your Empower Personal Dashboard™', url: 'signup/tools?marketing_param=zs_cashflow&btn=8' },
-  { element: 'zs_savingsplanner',           paramValue: 'zs_savingsplanner', skipValue: 'false',  headingForm: 'Set up your Empower Personal Dashboard™', url: 'signup/tools?marketing_param=zs_savingsplanner&btn=9' },
-  { element: 'zs_onboarding',               paramValue: 'zs_onboarding', skipValue: 'false',  headingForm: 'Set up your Empower Personal Dashboard™', url: 'signup/onboarding?marketing_param=zs_onboarding&btn=10' },
-  { element: 'zs_customretirement',         paramValue: 'utmcct=customretirement|zs_retirement', skipValue: 'false',  headingForm: 'Set up your Empower Personal Dashboard™', url: 'signup/tools?marketing_param=zs_customretirement&btn=11' },
+  { element: 'defaultForm',                 paramValue: '',                          skipValue: '',       headingForm: 'Create your login', url: '/signup/onboarding?btn=1' }, 
+  { element: 'RetirementIntentAffiliate',   paramValue: 'RetirementIntentAffiliate', skipValue: 'false',  headingForm: 'Create your login', url: 'signup/tools?marketing_param=RetirementIntentAffiliate&btn=2' },
+  { element: 'zs_tools',                    paramValue: 'zs_tools', skipValue: 'false',  headingForm: 'Create your login', url: 'signup/tools?marketing_param=zs_tools&btn=3' },
+  { element: 'zs_investment',               paramValue: 'zs_investment', skipValue: 'false',  headingForm: 'Create your login', url: 'signup/onboarding?marketing_param=zs_investment&btn=4' },
+  { element: 'zs_retirement',               paramValue: 'zs_retirement', skipValue: 'false',  headingForm: 'Create your login', url: 'signup/tools?marketing_param=zs_retirement&btn=5' },
+  { element: 'zs_networth',                 paramValue: 'zs_networth', skipValue: 'false',  headingForm: 'Create your login', url: 'signup/tools?marketing_param=zs_networth&btn=6' },
+  { element: 'zs_budgeting',                paramValue: 'zs_budgeting', skipValue: 'false',  headingForm: 'Create your login', url: 'signup/tools?marketing_param=zs_budgeting&btn=7' },
+  { element: 'zs_cashflow',                 paramValue: 'zs_cashflow', skipValue: 'false',  headingForm: 'Create your login', url: 'signup/tools?marketing_param=zs_cashflow&btn=8' },
+  { element: 'zs_savingsplanner',           paramValue: 'zs_savingsplanner', skipValue: 'false',  headingForm: 'Create your login', url: 'signup/tools?marketing_param=zs_savingsplanner&btn=9' },
+  { element: 'zs_onboarding',               paramValue: 'zs_onboarding', skipValue: 'false',  headingForm: 'Create your login', url: 'signup/onboarding?marketing_param=zs_onboarding&btn=10' },
+  { element: 'zs_customretirement',         paramValue: 'utmcct=customretirement|zs_retirement', skipValue: 'false',  headingForm: 'Create your login', url: 'signup/tools?marketing_param=zs_customretirement&btn=11' },
  
   //skipFirstUse parameters
   { element: 'ao_premierira',               paramValue: 'ao_premierira', skipValue: 'true',  headingForm: 'Open an Empower Premier IRA', url: 'signup/premier-ira?marketing_param=ao_premierira&btn=12' },

@@ -61,7 +61,7 @@ export class MarketingParamsPage extends BasePage {
             return this.page.locator('h4 p span span');
         }
 
-        return this.page.locator('h4 p span');
+        return this.page.locator('h4 p span').first();
 
     }
 }

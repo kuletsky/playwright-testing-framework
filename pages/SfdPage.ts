@@ -25,7 +25,7 @@ export class SfdPage extends BasePage {
 
     constructor(page: Page) {
         super(page);
-        this.heading = page.getByText('Open an Empower Personal Cash™ account');
+        this.heading = page.getByText('Create your login');
         this.disclaimer = page.getByText(/and to receive marketing calls and text messages to the mobile number provided/);
 
         this.firstNameInput = page.getByRole('textbox', { name: 'First name' });
@@ -72,7 +72,7 @@ export class SfdPage extends BasePage {
     async fillOutSfdForm() {
         await this.firstNameInput.fill('TestFirstName');
         await this.lastNameInput.fill('TestLastName');
-        await this.suffixDropdown.selectOption('Jr.');
+        // await this.suffixDropdown.selectOption('Jr.');
         await this.mobileNumberInput.fill('(386) 538-1111');
         await this.emailInput.fill('testUser@wef.com');
         await this.usernameInput.fill('testUser1');

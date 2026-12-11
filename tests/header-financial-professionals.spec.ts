@@ -195,7 +195,7 @@ test.describe('Resources menu functionality', () => {
     const resourcesLinks = [
         { name: "Prospecting & proposals", menuHeading: "Prospecting & proposals", url: "/financial-professionals/what-we-offer/prospecting-proposals", pageHeading: "Empower Proposal System" },
         { name: "Plan management", menuHeading: "Plan management" },
-        { name: "Advisor toolkit", menuHeading: "Advisor toolkit", url: "/financial-professionals/resources/advisor-toolkit", pageHeading: "Resources for your workplace client conversations" },
+        { name: "Advisor toolkit", menuHeading: "Advisor toolkit", url: "/financial-professionals/resources/your-advisor-toolkit", pageHeading: "Resources for your workplace client conversations" },
         { name: "TPA toolkit", menuHeading: "TPA toolkit", url: "/financial-professionals/resources/tpa-toolkit", pageHeading: "Working together. Winning together." },
         { name: "Plan sponsor toolkit", menuHeading: "Plan sponsor toolkit", url: "/financial-professionals/resources/plan-sponsor-toolkit", pageHeading: "Solutions and support for every  client conversation" },
         { name: "Participant toolkit", menuHeading: "Participant toolkit", url: "/financial-professionals/resources/participant-toolkit", pageHeading: "The Empower experience" },
@@ -231,8 +231,8 @@ test.describe('Insights menu functionality', () => {
     // Data-driven tests for Insights menu items
     const insightsLinks = [
         { name: "Investment Insights", menuHeading: "Investment Insights", url: "/investment-insights", pageHeading: "Latest Content" },
-        { name: "Legislative & regulatory news", menuHeading: "Legislative & regulatory news", url: "/financial-professionals/insights/legislative-and-regulatory-news", pageHeading: "Legislative and regulatory news" },
-        { name: "The Currency", menuHeading: "The Currency", url: "/the-currency/life/homeowners-35-trillion-equity", pageHeading: "The Currency" },
+        { name: "Legislative & regulatory news", menuHeading: "Legislative & regulatory news", url: "/financial-professionals/insights/legislative-regulatory", pageHeading: "Legislative and regulatory news" },
+        { name: "The Currency", menuHeading: "The Currency", url: "/the-currency", pageHeading: "The Currency" },
     ]
     for (const link of insightsLinks) {
         test(`Click Insights - ${link.name}`, async ({ finProfPage, page }) => {
