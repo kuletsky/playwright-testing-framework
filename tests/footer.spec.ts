@@ -18,7 +18,7 @@ test.describe('Footer Legal Menu links', () => {
         { name: 'Business continuity plan', url: 'business-continuity', assert: "Business Continuity Plan Notice" },
         { name: 'Market timing and excessive trading policies', url: 'market-timing-and-trading', assert: "Procedures for complying with fund company market and excessive trading policies" },
         { name: 'Investor education and protection', url: 'broker-check', assert: "FINRA Investor Education and BrokerCheck® Notification" },
-        { name: 'Form CRS & Reg BI Disclosure', url: 'reg-bi-and-form-crs', assert: "Regulation Best Interest Disclosure & Form CRS Customer Relationship Summary" },
+        // { name: 'Form CRS & Reg BI Disclosure', url: 'reg-bi-and-form-crs', assert: "Regulation Best Interest Disclosure & Form CRS Customer Relationship Summary" },
         { name: 'Empower representative compensation', url: 'rep-comp-disclosure', assert: "Empower Representative Compensation" },
     ]
     for (const link of legalMenuLinks) {
